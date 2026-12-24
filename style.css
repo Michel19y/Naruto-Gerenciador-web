@@ -32,6 +32,7 @@
   --col-sobrevivencia: #4ade80;
   --col-mensal:        #22d3ee;
   --col-bloqueado:     #6b7280;
+  --col-meus:          #60a5fa;
 }
 
 body {
@@ -221,6 +222,17 @@ body {
 .ninja-card.locked .stat-value.highlight { color: #8b8f99; }
 .ninja-card.locked .tag,
 .ninja-card.locked .tag-stars { color: #7c818c; background: transparent; border-color: #2c2e37; }
+
+/* ── TENHO ── */
+.ninja-card[data-col="meus"] { --col: var(--col-meus); }
+.col-badge[data-col="meus"]  { background: rgba(96,165,250,.15); color: var(--col-meus); }
+.card-maxed { border-top: 1px solid var(--border); padding-top: 10px; font-size: .8rem; font-weight: 600; color: var(--accent); }
+
+/* ── RESUMO ── */
+.summary { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.summary:empty { display: none; }
+.summary span { background: var(--bg-card); border: 1px solid var(--border); border-radius: 20px; padding: 6px 14px; color: var(--text-muted); }
+.summary b { color: var(--text); }
 
 /* ── NINJA CARD ── */
 .ninja-card {

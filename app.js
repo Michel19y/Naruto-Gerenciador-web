@@ -18,6 +18,7 @@ const COLLECTIONS = [
   'pontos_sol',
   'treino_sobrevivencia',
   // 'pontos_mensal',       // todos comprados
+  'meus',
   'bloqueado',
 ];
 const ELEMENTOS = ['Fogo', 'Água', 'Vento', 'Terra', 'Relâmpago'];
@@ -30,6 +31,7 @@ const COL_NAMES = {
   pontos_sol: 'Sol',
   treino_sobrevivencia: 'Sobrevivência',
   bloqueado: 'Bloqueado',
+  meus: 'Tenho',
   Todos: 'Todos',
 };
 
@@ -91,6 +93,13 @@ function applyFilters() {
   } else if (filters.sortOrder === 'Mais Perto de Upar') {
     result.sort(function(a, b) { return (a.fragmentosFaltando || 0) - (b.fragmentosFaltando || 0); });
   }
+  // Quem não tem o que comparar (sem preço, ou já no máximo) não entra na frente da ordenação.
+  const semValor = {
+    'Mais Barato (Total)': function(n) { return !n.custoTotal; },
+    'Mais Perto de Upar': function(n) { return !n.fragmentos_total; },
+  }[filters.sortOrder];
+  if (semValor) result.sort(function(a, b) { return semValor(a) - semValor(b); });
+
   // Bloqueados ficam sempre no fim, para não se misturarem na ordenação (sort é estável).
   result.sort(function(a, b) {
     return (a.collection === 'bloqueado') - (b.collection === 'bloqueado') ||
@@ -98,6 +107,26 @@ function applyFilters() {
   });
 
   filteredNinjas = result;
+}
+
+// --- RESUMO ---
+// Conta por nome: um mesmo ninja pode aparecer em mais de uma lista.
+function renderSummary() {
+  const tenho = new Map();
+  const bloqueados = new Set();
+  allNinjas.forEach(function(n) {
+    const chave = (n.ninja || '').toLowerCase().replace(/\s*\[/, ' [');
+    if (n.collection === 'bloqueado') bloqueados.add(chave);
+    else tenho.set(chave, n);
+  });
+  const maximo = Array.from(tenho.values()).filter(function(n) {
+    return n.estrelas === 5 && !n.fragmentos_total;
+  }).length;
+  document.getElementById('summary').innerHTML =
+    '<span><b>' + tenho.size + '</b> tenho</span>' +
+    '<span><b>' + maximo + '</b> no máximo</span>' +
+    '<span><b>' + bloqueados.size + '</b> bloqueados</span>' +
+    '<span><b>' + (tenho.size + bloqueados.size) + '</b> no total</span>';
 }
 
 // --- FIREBASE CRUD ---
@@ -122,6 +151,7 @@ async function loadNinjas() {
       });
     }
     allNinjas = all;
+    renderSummary();
     applyFilters();
     renderCards();
   } catch (e) {
@@ -210,7 +240,20 @@ function createCard(ninja) {
   const custo     = ninja.custoTotal != null ? fmtNum(Math.round(ninja.custoTotal)) : 'N/A';
 
   const bloqueado = ninja.collection === 'bloqueado';
-  const semDados = bloqueado && !ninja.preco && !ninja.fragmentos_total;
+  const semDados = !ninja.preco && !ninja.fragmentos_total;
+  const noMaximo = !bloqueado && semDados && ninja.estrelas === 5;
+  const semPreco = !ninja.preco;
+
+  function stat(label, value, cls) {
+    return '<div class="stat"><span class="stat-label">' + label + '</span><span class="stat-value' + (cls || '') + '">' + escapeHtml(value) + '</span></div>';
+  }
+  const stats = semDados
+    ? (noMaximo ? '<div class="card-maxed"><i class="fa-solid fa-crown"></i> Estrelas no máximo</div>' : '')
+    : '<div class="card-stats">' +
+        (semPreco
+          ? stat('Fragmentos', fmtNum(ninja.fragmentos_atual) + ' / ' + fragTotal) + stat('Faltando', faltando, ' highlight')
+          : stat('Preço', preco) + stat('Frag. Total', fragTotal) + stat('Custo Total', custo) + stat('Faltando', faltando, ' highlight')) +
+      '</div>';
 
   const card = document.createElement('div');
   card.className = 'ninja-card' + (bloqueado ? ' locked' : '');
@@ -228,12 +271,7 @@ function createCard(ninja) {
       starsHtml(ninja.estrelas) +
       '<span class="tag">' + escapeHtml(elemento) + '</span>' +
     '</div>' +
-    (semDados ? '' : '<div class="card-stats">' +
-      '<div class="stat"><span class="stat-label">Preço</span><span class="stat-value">' + escapeHtml(preco) + '</span></div>' +
-      '<div class="stat"><span class="stat-label">Frag. Total</span><span class="stat-value">' + escapeHtml(fragTotal) + '</span></div>' +
-      '<div class="stat"><span class="stat-label">Custo Total</span><span class="stat-value">' + escapeHtml(custo) + '</span></div>' +
-      '<div class="stat"><span class="stat-label">Faltando</span><span class="stat-value highlight">' + escapeHtml(faltando) + '</span></div>' +
-    '</div>');
+    stats;
 
   card.addEventListener('click', function(e) {
     if (!e.target.closest('.btn-delete')) openEditModal(ninja);
@@ -288,7 +326,7 @@ async function handleAddSave() {
   const fragFalta = parseInt(document.getElementById('add-frag-falta').value) || 0;
   const estrelas = document.getElementById('add-estrelas').value;
 
-  if (addFormState.colecao === 'bloqueado') {
+  if (addFormState.colecao === 'bloqueado' || addFormState.colecao === 'meus') {
     if (!ninja) {
       alert('Preencha o Nome.');
       return;
