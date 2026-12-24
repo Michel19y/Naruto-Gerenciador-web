@@ -22,7 +22,8 @@ const COLLECTIONS = [
   'bloqueado',
 ];
 const ELEMENTOS = ['Fogo', 'Água', 'Vento', 'Terra', 'Relâmpago'];
-const SORT_OPTIONS = ['Padrão', 'Mais Barato (Total)', 'Mais Perto de Upar'];
+const PAGE_SIZE = 24;
+const SORT_OPTIONS = ['Nome (A–Z)', 'Mais Barato (Total)', 'Mais Perto de Upar'];
 
 const COL_NAMES = {
   pontos_guilda: 'Guilda',
@@ -38,7 +39,8 @@ const COL_NAMES = {
 // --- STATE ---
 let allNinjas = [];
 let filteredNinjas = [];
-let filters = { text: '', estrelas: null, elemento: 'Todos', colecao: 'Todos', sortOrder: 'Padrão' };
+let filters = { text: '', estrelas: null, elemento: 'Todos', colecao: 'Todos', sortOrder: 'Nome (A–Z)' };
+let page = 1;
 let editNinja = null;
 let deleteTarget = null;
 let addFormState = { elemento: 'Nenhum', colecao: COLLECTIONS[0] };
@@ -88,6 +90,8 @@ function applyFilters() {
   if (filters.elemento && filters.elemento !== 'Todos') {
     result = result.filter(function(n) { return n.elemento === filters.elemento; });
   }
+  // Ordem alfabética é a base; as outras ordenações usam o nome como desempate (sort é estável).
+  result.sort(function(a, b) { return (a.ninja || '').localeCompare(b.ninja || '', 'pt-BR', { sensitivity: 'base' }); });
   if (filters.sortOrder === 'Mais Barato (Total)') {
     result.sort(function(a, b) { return (a.custoTotal || 0) - (b.custoTotal || 0); });
   } else if (filters.sortOrder === 'Mais Perto de Upar') {
@@ -100,11 +104,10 @@ function applyFilters() {
   }[filters.sortOrder];
   if (semValor) result.sort(function(a, b) { return semValor(a) - semValor(b); });
 
-  // Bloqueados ficam sempre no fim, para não se misturarem na ordenação (sort é estável).
-  result.sort(function(a, b) {
-    return (a.collection === 'bloqueado') - (b.collection === 'bloqueado') ||
-      (a.collection === 'bloqueado' ? (a.ninja || '').localeCompare(b.ninja || '', 'pt-BR') : 0);
-  });
+  // Fora do A–Z, bloqueados ficam no fim para não se misturarem na ordenação.
+  if (filters.sortOrder !== 'Nome (A–Z)') {
+    result.sort(function(a, b) { return (a.collection === 'bloqueado') - (b.collection === 'bloqueado'); });
+  }
 
   filteredNinjas = result;
 }
@@ -215,8 +218,74 @@ function renderCards() {
     $btnClearFilters.classList.toggle('hidden', !hasFilters);
   } else {
     $emptyState.classList.add('hidden');
-    filteredNinjas.forEach(function(n) { $grid.appendChild(createCard(n)); });
+    page = Math.min(Math.max(1, page), totalPages());
+    const inicio = (page - 1) * PAGE_SIZE;
+    filteredNinjas.slice(inicio, inicio + PAGE_SIZE).forEach(function(n) { $grid.appendChild(createCard(n)); });
   }
+  renderPagers();
+}
+
+// --- PAGINAÇÃO ---
+function totalPages() {
+  return Math.max(1, Math.ceil(filteredNinjas.length / PAGE_SIZE));
+}
+
+function goToPage(p) {
+  page = p;
+  renderCards();
+  window.scrollTo(0, 0);
+}
+
+function renderPagers() {
+  const total = totalPages();
+  document.querySelectorAll('.pager').forEach(function(el) {
+    el.innerHTML = '';
+    el.classList.toggle('hidden', total < 2);
+    if (total < 2) return;
+
+    function arrow(icon, label, target) {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'btn btn-ghost';
+      b.setAttribute('aria-label', label);
+      b.innerHTML = '<i class="fa-solid ' + icon + '"></i>';
+      b.disabled = target < 1 || target > total;
+      b.addEventListener('click', function() { goToPage(target); });
+      return b;
+    }
+
+    const select = document.createElement('select');
+    select.className = 'input pager-select';
+    select.setAttribute('aria-label', 'Ir para a página');
+    for (let i = 1; i <= total; i++) {
+      // Mostra o intervalo de letras de cada página, para achar o ninja mais rápido.
+      const first = filteredNinjas[(i - 1) * PAGE_SIZE].ninja || '';
+      const letra = filters.sortOrder === 'Nome (A–Z)' ? ' · ' + first.slice(0, 3) : '';
+      select.add(new Option('Página ' + i + ' de ' + total + letra, i, false, i === page));
+    }
+    select.addEventListener('change', function() { goToPage(Number(select.value)); });
+
+    el.append(arrow('fa-chevron-left', 'Página anterior', page - 1), select,
+      arrow('fa-chevron-right', 'Próxima página', page + 1));
+  });
+}
+
+// --- IMAGENS ---
+function imageUrl(name, width) {
+  const key = String(name || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9&]/g, '');
+  const path = NINJA_IMAGES[key];
+  if (!path) return null;
+  if (path.indexOf('img/') === 0) return path;
+  const parts = path.split('?');
+  return 'https://static.wikia.nocookie.net/narutoonline2252/images/' + parts[0] +
+    '/revision/latest/scale-to-width-down/' + width + '?' + (parts[1] || '');
+}
+
+function portraitHtml(name, width) {
+  const url = imageUrl(name, width);
+  return '<div class="portrait"><i class="fa-solid fa-user-ninja"></i>' +
+    (url ? '<img src="' + escapeHtml(url) + '" alt="" loading="lazy" onerror="this.remove()">' : '') +
+    '</div>';
 }
 
 function starsHtml(n) {
@@ -259,8 +328,9 @@ function createCard(ninja) {
   card.className = 'ninja-card' + (bloqueado ? ' locked' : '');
   card.setAttribute('data-col', ninja.collection || '');
   card.innerHTML =
+    '<div class="card-top">' + portraitHtml(ninja.ninja, 160) + '<div class="card-info">' +
     '<div class="card-header">' +
-      '<i class="fa-solid ' + (bloqueado ? 'fa-lock' : 'fa-user-ninja') + ' card-ninja-icon"></i>' +
+      (bloqueado ? '<i class="fa-solid fa-lock card-ninja-icon"></i>' : '') +
       '<span class="card-name">' + escapeHtml(ninja.ninja) + '</span>' +
       '<button class="btn-delete" type="button" title="Excluir">' +
         '<i class="fa-solid fa-trash"></i>' +
@@ -271,6 +341,7 @@ function createCard(ninja) {
       starsHtml(ninja.estrelas) +
       '<span class="tag">' + escapeHtml(elemento) + '</span>' +
     '</div>' +
+    '</div></div>' +
     stats;
 
   card.addEventListener('click', function(e) {
@@ -361,6 +432,7 @@ function openEditModal(ninja) {
 
   document.getElementById('edit-modal-title').textContent = 'Editar ' + (ninja.ninja || '');
   document.getElementById('edit-ninja').value = ninja.ninja || '';
+  document.getElementById('edit-portrait').innerHTML = imageUrl(ninja.ninja, 300) ? portraitHtml(ninja.ninja, 300) : '';
   document.getElementById('edit-preco').value = ninja.preco != null ? ninja.preco.toString() : '';
   document.getElementById('edit-frag-total').value = ninja.fragmentos_total != null ? ninja.fragmentos_total.toString() : '';
   const fragFaltaEdit = Math.max(0, (ninja.fragmentos_total || 0) - (ninja.fragmentos_atual || 0));
@@ -418,6 +490,7 @@ function handleFilterApply() {
   const estrelasVal = document.getElementById('filter-estrelas').value;
   filters.estrelas = estrelasVal ? parseInt(estrelasVal) : null;
   filters.elemento = filterFormState.elemento || 'Todos';
+  page = 1;
   filters.colecao = filterFormState.colecao || 'Todos';
   filters.sortOrder = filterFormState.sortOrder;
 
@@ -427,7 +500,8 @@ function handleFilterApply() {
 }
 
 function clearFilters() {
-  filters = { text: '', estrelas: null, elemento: 'Todos', colecao: 'Todos', sortOrder: 'Padrão' };
+  filters = { text: '', estrelas: null, elemento: 'Todos', colecao: 'Todos', sortOrder: 'Nome (A–Z)' };
+  page = 1;
   applyFilters();
   renderCards();
 }

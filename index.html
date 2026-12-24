@@ -46,7 +46,9 @@
 
     <div id="summary" class="summary"></div>
 
+    <nav class="pager hidden"></nav>
     <div id="cards-grid" class="cards-grid hidden"></div>
+    <nav class="pager hidden"></nav>
   </main>
 
   <!-- Modal: Adicionar Ninja -->
@@ -116,6 +118,7 @@
         </button>
       </div>
       <div class="modal-body">
+        <div id="edit-portrait" class="edit-portrait"></div>
         <div class="field-group">
           <label class="field-label" for="edit-ninja">Nome do ninja</label>
           <input id="edit-ninja" type="text" class="input input-readonly" readonly>
@@ -222,6 +225,7 @@
 
   <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+  <script src="images.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
