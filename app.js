@@ -425,6 +425,18 @@ async function handleAddSave() {
 }
 
 // --- EDIT MODAL ---
+// Mostra na hora a imagem que o cartão já baixou e troca pela maior quando ela chegar.
+function showEditPortrait(name) {
+  const box = document.getElementById('edit-portrait');
+  box.innerHTML = imageUrl(name, 160) ? portraitHtml(name, 160) : '';
+  const img = box.querySelector('img');
+  if (!img) return;
+  img.loading = 'eager';
+  const big = new Image();
+  big.onload = function() { img.src = big.src; };
+  big.src = imageUrl(name, 300);
+}
+
 function openEditModal(ninja) {
   editNinja = ninja;
   editFormState.elemento = ninja.elemento || 'Ainda não adicionado';
@@ -432,7 +444,7 @@ function openEditModal(ninja) {
 
   document.getElementById('edit-modal-title').textContent = 'Editar ' + (ninja.ninja || '');
   document.getElementById('edit-ninja').value = ninja.ninja || '';
-  document.getElementById('edit-portrait').innerHTML = imageUrl(ninja.ninja, 300) ? portraitHtml(ninja.ninja, 300) : '';
+  showEditPortrait(ninja.ninja);
   document.getElementById('edit-preco').value = ninja.preco != null ? ninja.preco.toString() : '';
   document.getElementById('edit-frag-total').value = ninja.fragmentos_total != null ? ninja.fragmentos_total.toString() : '';
   const fragFaltaEdit = Math.max(0, (ninja.fragmentos_total || 0) - (ninja.fragmentos_atual || 0));
