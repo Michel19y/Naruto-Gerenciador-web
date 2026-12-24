@@ -31,6 +31,7 @@
   --col-sol:           #fb923c;
   --col-sobrevivencia: #4ade80;
   --col-mensal:        #22d3ee;
+  --col-bloqueado:     #6b7280;
 }
 
 body {
@@ -209,6 +210,17 @@ body {
 .col-badge[data-col="pontos_sol"]           { background: rgba(251,146,60,.15); color: var(--col-sol); }
 .col-badge[data-col="treino_sobrevivencia"] { background: rgba(74,222,128,.15); color: var(--col-sobrevivencia); }
 .col-badge[data-col="pontos_mensal"]        { background: rgba(34,211,238,.15); color: var(--col-mensal); }
+
+/* ── BLOQUEADO (ainda não recrutado) ── */
+.ninja-card[data-col="bloqueado"] { --col: var(--col-bloqueado); }
+.col-badge[data-col="bloqueado"]  { background: rgba(107,114,128,.18); color: #9ca3af; }
+.ninja-card.locked { background: #15151b; border-style: dashed; border-left-style: solid; }
+.ninja-card.locked:hover { background: #1b1b23; }
+.ninja-card.locked .card-name,
+.ninja-card.locked .stat-value,
+.ninja-card.locked .stat-value.highlight { color: #8b8f99; }
+.ninja-card.locked .tag,
+.ninja-card.locked .tag-stars { color: #7c818c; background: transparent; border-color: #2c2e37; }
 
 /* ── NINJA CARD ── */
 .ninja-card {
