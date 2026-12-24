@@ -223,6 +223,7 @@ function renderCards() {
     filteredNinjas.slice(inicio, inicio + PAGE_SIZE).forEach(function(n) { $grid.appendChild(createCard(n)); });
   }
   renderPagers();
+  preloadImages();
 }
 
 // --- PAGINAÇÃO ---
@@ -268,6 +269,36 @@ function renderPagers() {
     el.append(arrow('fa-chevron-left', 'Página anterior', page - 1), select,
       arrow('fa-chevron-right', 'Próxima página', page + 1));
   });
+}
+
+// --- PRÉ-CARREGAMENTO ---
+// Em segundo plano, nesta ordem: modal da página atual, cartões da próxima e depois todo o resto.
+let preloadRound = 0;
+function preloadImages() {
+  const round = ++preloadRound;
+  if (navigator.connection && navigator.connection.saveData) return; // respeita a economia de dados
+  const inicio = (page - 1) * PAGE_SIZE;
+  const em = function(largura) { return function(n) { return imageUrl(n.ninja, largura); }; };
+  const urls = Array.from(new Set(
+    filteredNinjas.slice(inicio, inicio + PAGE_SIZE).map(em(300))
+      .concat(filteredNinjas.slice(inicio + PAGE_SIZE, inicio + 2 * PAGE_SIZE).map(em(160)),
+        allNinjas.map(em(160)), allNinjas.map(em(300)))
+      .filter(Boolean)));
+
+  let i = 0;
+  async function next() {
+    while (round === preloadRound && i < urls.length) { // mudou de página: abandona a fila antiga
+      const url = urls[i++];
+      if (window.caches && await caches.match(new URL(url, location.href).href)) continue; // já está guardada
+      await new Promise(function(done) {
+        const img = new Image();
+        img.onload = img.onerror = done;
+        img.src = url;
+      });
+    }
+  }
+  // Espera um pouco para os cartões visíveis terem prioridade; 3 downloads por vez.
+  setTimeout(function() { next(); next(); next(); }, 800);
 }
 
 // --- IMAGENS ---
@@ -570,3 +601,8 @@ document.querySelectorAll('.modal-overlay').forEach(function(overlay) {
 
 // --- INIT ---
 loadNinjas();
+
+// --- CACHE DE IMAGENS ---
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js').catch(function(e) { console.warn('Sem cache de imagens:', e); });
+}
