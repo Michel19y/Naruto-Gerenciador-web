@@ -1,0 +1,282 @@
+[
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/pontos_sol/KfIv06i5F2c2cXk5Ruon",
+  "fields": {
+   "ninja": {
+    "stringValue": "Kushina Uzumaki"
+   },
+   "fragmentos_total": {
+    "integerValue": "100"
+   },
+   "fragmentos_atual": {
+    "integerValue": "50"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "preco": {
+    "integerValue": "400"
+   },
+   "elemento": {
+    "stringValue": "Vento"
+   }
+  },
+  "createTime": "2025-11-02T04:58:20.485068Z",
+  "updateTime": "2026-11-30T16:18:30.215120Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/pontos_sol/LBKFBlJddQmRJr4mLwuR",
+  "fields": {
+   "ninja": {
+    "stringValue": "Omoi"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "elemento": {
+    "stringValue": "Relâmpago"
+   },
+   "fragmentos_total": {
+    "integerValue": "200"
+   },
+   "fragmentos_atual": {
+    "integerValue": "66"
+   },
+   "preco": {
+    "integerValue": "200"
+   },
+   "estrelas": {
+    "integerValue": "4"
+   }
+  },
+  "createTime": "2025-11-02T04:55:56.754478Z",
+  "updateTime": "2026-12-24T18:50:54.481875Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/pontos_sol/LWFo2vqZsri2CCGS7vxa",
+  "fields": {
+   "estrelas": {
+    "integerValue": "4"
+   },
+   "ninja": {
+    "stringValue": "Kushimaru Kuriarere[Reanimação]"
+   },
+   "elemento": {
+    "stringValue": "Vento"
+   },
+   "fragmentos_total": {
+    "integerValue": "200"
+   },
+   "fragmentos_atual": {
+    "integerValue": "30"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "preco": {
+    "integerValue": "200"
+   }
+  },
+  "createTime": "2025-11-02T05:03:12.657017Z",
+  "updateTime": "2026-12-24T18:50:54.541719Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/pontos_sol/X8lt0pAYgKYfQnZW16wE",
+  "fields": {
+   "fragmentos_total": {
+    "integerValue": "200"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_atual": {
+    "integerValue": "18"
+   },
+   "elemento": {
+    "stringValue": "Água"
+   },
+   "preco": {
+    "integerValue": "200"
+   },
+   "estrelas": {
+    "integerValue": "4"
+   },
+   "ninja": {
+    "stringValue": "Mangetsu Hozuki[Reanimação]"
+   }
+  },
+  "createTime": "2025-11-02T05:04:06.560861Z",
+  "updateTime": "2026-12-24T18:50:54.616967Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/pontos_sol/XTTmdwRpjgbnnPWIYxXM",
+  "fields": {
+   "ninja": {
+    "stringValue": "Chojuro[Sete Espadachins Ninja]"
+   },
+   "preco": {
+    "integerValue": "200"
+   },
+   "estrelas": {
+    "integerValue": "4"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_atual": {
+    "integerValue": "0"
+   },
+   "elemento": {
+    "stringValue": "Água"
+   },
+   "fragmentos_total": {
+    "integerValue": "200"
+   }
+  },
+  "createTime": "2025-11-02T04:54:59.882202Z",
+  "updateTime": "2026-01-26T01:13:38.734628Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/pontos_sol/Yp8UzRw5sv8jbSkidbCA",
+  "fields": {
+   "preco": {
+    "integerValue": "200"
+   },
+   "estrelas": {
+    "integerValue": "4"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "elemento": {
+    "stringValue": "Água"
+   },
+   "ninja": {
+    "stringValue": "Fukuki Suikazan[Reanimação]"
+   },
+   "fragmentos_atual": {
+    "integerValue": "69"
+   },
+   "fragmentos_total": {
+    "integerValue": "200"
+   }
+  },
+  "createTime": "2025-11-02T05:07:00.493237Z",
+  "updateTime": "2026-12-24T18:50:54.717498Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/pontos_sol/fm5fWdBOZOnyKxCCAXOl",
+  "fields": {
+   "elemento": {
+    "stringValue": "Água"
+   },
+   "ninja": {
+    "stringValue": "Utakata[Jinchuuriki da Seis Caudas]"
+   },
+   "estrelas": {
+    "integerValue": "4"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "preco": {
+    "integerValue": "400"
+   },
+   "fragmentos_total": {
+    "integerValue": "200"
+   },
+   "fragmentos_atual": {
+    "integerValue": "73"
+   }
+  },
+  "createTime": "2025-11-02T04:59:27.273183Z",
+  "updateTime": "2026-12-24T18:50:54.786531Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/pontos_sol/llPkwyoFu4jTtfIsGhdu",
+  "fields": {
+   "elemento": {
+    "stringValue": "Relâmpago"
+   },
+   "preco": {
+    "integerValue": "150"
+   },
+   "estrelas": {
+    "integerValue": "4"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_total": {
+    "integerValue": "200"
+   },
+   "fragmentos_atual": {
+    "integerValue": "127"
+   },
+   "ninja": {
+    "stringValue": "Toroi[Reanimação]"
+   }
+  },
+  "createTime": "2025-11-02T05:05:35.151901Z",
+  "updateTime": "2026-12-24T18:50:54.854927Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/pontos_sol/nSP29Yg9fc81msTNndhi",
+  "fields": {
+   "preco": {
+    "integerValue": "200"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "elemento": {
+    "stringValue": "Relâmpago"
+   },
+   "fragmentos_atual": {
+    "integerValue": "68"
+   },
+   "fragmentos_total": {
+    "integerValue": "200"
+   },
+   "estrelas": {
+    "integerValue": "4"
+   },
+   "ninja": {
+    "stringValue": "Samui"
+   }
+  },
+  "createTime": "2025-11-02T04:56:38.971392Z",
+  "updateTime": "2026-12-24T18:50:54.913514Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/pontos_sol/z3rqtS32qiQ5b5dXFHDE",
+  "fields": {
+   "fragmentos_total": {
+    "integerValue": "100"
+   },
+   "fragmentos_atual": {
+    "integerValue": "32"
+   },
+   "elemento": {
+    "stringValue": "Fogo"
+   },
+   "preco": {
+    "integerValue": "200"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "ninja": {
+    "stringValue": "Jinpachi Munashi[Reanimação]"
+   }
+  },
+  "createTime": "2025-11-02T05:01:42.762585Z",
+  "updateTime": "2026-12-24T18:50:54.990406Z"
+ }
+]

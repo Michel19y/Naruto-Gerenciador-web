@@ -1,0 +1,650 @@
+[
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/treino_sobrevivencia/1vhiEWFNBZfUJFlQVnJy",
+  "fields": {
+   "origem": {
+    "stringValue": "treino_sobrevivencia"
+   },
+   "ninja": {
+    "stringValue": "Mifune"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "elemento": {
+    "stringValue": "Terra"
+   },
+   "estrelas": {
+    "integerValue": "4"
+   },
+   "fragmentos_total": {
+    "integerValue": "200"
+   },
+   "preco": {
+    "integerValue": "1300"
+   },
+   "fragmentos_atual": {
+    "integerValue": "50"
+   }
+  },
+  "createTime": "2025-11-01T18:49:36.729259Z",
+  "updateTime": "2026-12-24T18:50:55.077088Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/treino_sobrevivencia/3VOBMZfGWCf2UKb7X7tF",
+  "fields": {
+   "elemento": {
+    "stringValue": "Terra"
+   },
+   "preco": {
+    "integerValue": "320"
+   },
+   "fragmentos_total": {
+    "integerValue": "200"
+   },
+   "fragmentos_atual": {
+    "integerValue": "0"
+   },
+   "ninja": {
+    "stringValue": "Lee[Portão de Alegria]"
+   },
+   "estrelas": {
+    "integerValue": "4"
+   },
+   "origem": {
+    "stringValue": "treino_sobrevivencia"
+   },
+   "saldo": {
+    "nullValue": null
+   }
+  },
+  "createTime": "2025-11-01T18:49:37.566611Z",
+  "updateTime": "2026-03-05T16:38:46.608932Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/treino_sobrevivencia/AIIaDkGCP4VILa635zhw",
+  "fields": {
+   "fragmentos_atual": {
+    "integerValue": "79"
+   },
+   "preco": {
+    "integerValue": "320"
+   },
+   "origem": {
+    "stringValue": "treino_sobrevivencia"
+   },
+   "fragmentos_total": {
+    "integerValue": "200"
+   },
+   "elemento": {
+    "stringValue": "Vento"
+   },
+   "ninja": {
+    "stringValue": "Temari[Cúpula dos Cinco Kage]"
+   },
+   "estrelas": {
+    "integerValue": "4"
+   },
+   "saldo": {
+    "nullValue": null
+   }
+  },
+  "createTime": "2025-11-01T18:49:36.882354Z",
+  "updateTime": "2026-11-02T21:43:25.249201Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/treino_sobrevivencia/BamBpomWCaD4Ohchq1ci",
+  "fields": {
+   "fragmentos_total": {
+    "integerValue": "100"
+   },
+   "elemento": {
+    "stringValue": "Fogo"
+   },
+   "fragmentos_atual": {
+    "integerValue": "28"
+   },
+   "origem": {
+    "stringValue": "treino_sobrevivencia"
+   },
+   "preco": {
+    "integerValue": "1300"
+   },
+   "ninja": {
+    "stringValue": "Jiraiya[Modo Sennin]"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "saldo": {
+    "nullValue": null
+   }
+  },
+  "createTime": "2025-11-01T18:49:36.283752Z",
+  "updateTime": "2026-12-24T18:50:55.183861Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/treino_sobrevivencia/DCBd7DN7NCNmlQZnDeVY",
+  "fields": {
+   "fragmentos_atual": {
+    "integerValue": "54"
+   },
+   "fragmentos_total": {
+    "integerValue": "200"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "estrelas": {
+    "integerValue": "4"
+   },
+   "ninja": {
+    "stringValue": "Lee[Grande Guerra Ninja]"
+   },
+   "elemento": {
+    "stringValue": "Terra"
+   },
+   "preco": {
+    "integerValue": "320"
+   }
+  },
+  "createTime": "2026-02-04T00:20:19.232824Z",
+  "updateTime": "2026-12-24T18:50:55.237441Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/treino_sobrevivencia/DfKYfXXqSTLJGdZqA8tT",
+  "fields": {
+   "estrelas": {
+    "integerValue": "4"
+   },
+   "preco": {
+    "integerValue": "1300"
+   },
+   "fragmentos_atual": {
+    "integerValue": "111"
+   },
+   "elemento": {
+    "stringValue": "Relâmpago"
+   },
+   "fragmentos_total": {
+    "integerValue": "200"
+   },
+   "ninja": {
+    "stringValue": "Kinkaku[Reanimação]"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "origem": {
+    "stringValue": "treino_sobrevivencia"
+   }
+  },
+  "createTime": "2025-11-01T18:49:37.988979Z",
+  "updateTime": "2026-12-24T18:50:55.299598Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/treino_sobrevivencia/II2mExKnCu6eXoX5xYTF",
+  "fields": {
+   "estrelas": {
+    "integerValue": "4"
+   },
+   "ninja": {
+    "stringValue": "Danzou"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_total": {
+    "integerValue": "200"
+   },
+   "origem": {
+    "stringValue": "treino_sobrevivencia"
+   },
+   "elemento": {
+    "stringValue": "Fogo"
+   },
+   "fragmentos_atual": {
+    "integerValue": "55"
+   },
+   "preco": {
+    "integerValue": "1300"
+   }
+  },
+  "createTime": "2025-11-01T18:49:36.668533Z",
+  "updateTime": "2026-12-24T18:50:55.368140Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/treino_sobrevivencia/Q1AXySFDt1MPeNMj9lzl",
+  "fields": {
+   "estrelas": {
+    "integerValue": "4"
+   },
+   "preco": {
+    "integerValue": "460"
+   },
+   "fragmentos_atual": {
+    "integerValue": "106"
+   },
+   "elemento": {
+    "stringValue": "Terra"
+   },
+   "ninja": {
+    "stringValue": "Kurotsuchi"
+   },
+   "fragmentos_total": {
+    "integerValue": "200"
+   },
+   "origem": {
+    "stringValue": "treino_sobrevivencia"
+   },
+   "saldo": {
+    "nullValue": null
+   }
+  },
+  "createTime": "2025-11-01T18:49:36.795270Z",
+  "updateTime": "2026-12-24T18:50:55.399333Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/treino_sobrevivencia/RY23imnce4YUoOwOyNOE",
+  "fields": {
+   "saldo": {
+    "nullValue": null
+   },
+   "elemento": {
+    "stringValue": "Água"
+   },
+   "ninja": {
+    "stringValue": "Kabuto[Cobra]"
+   },
+   "origem": {
+    "stringValue": "treino_sobrevivencia"
+   },
+   "preco": {
+    "integerValue": "650"
+   },
+   "fragmentos_total": {
+    "integerValue": "200"
+   },
+   "estrelas": {
+    "integerValue": "4"
+   },
+   "fragmentos_atual": {
+    "integerValue": "1"
+   }
+  },
+  "createTime": "2025-11-01T18:49:37.930019Z",
+  "updateTime": "2026-12-24T18:50:55.456714Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/treino_sobrevivencia/SDy3ys5fVaJa9ZUcqyy7",
+  "fields": {
+   "saldo": {
+    "nullValue": null
+   },
+   "origem": {
+    "stringValue": "treino_sobrevivencia"
+   },
+   "ninja": {
+    "stringValue": "Ameyuri Ringo [Reanimação]"
+   },
+   "estrelas": {
+    "integerValue": "4"
+   },
+   "preco": {
+    "integerValue": "1300"
+   },
+   "elemento": {
+    "stringValue": "Relâmpago"
+   },
+   "fragmentos_atual": {
+    "integerValue": "0"
+   },
+   "fragmentos_total": {
+    "integerValue": "200"
+   }
+  },
+  "createTime": "2025-11-01T18:49:38.253896Z",
+  "updateTime": "2026-07-06T16:25:48.611215Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/treino_sobrevivencia/SOFEVEeWHqOshLEvi6yd",
+  "fields": {
+   "fragmentos_atual": {
+    "integerValue": "84"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "origem": {
+    "stringValue": "treino_sobrevivencia"
+   },
+   "elemento": {
+    "stringValue": "Relâmpago"
+   },
+   "ninja": {
+    "stringValue": "Killer B 7 esapadas"
+   },
+   "fragmentos_total": {
+    "integerValue": "200"
+   },
+   "preco": {
+    "integerValue": "1300"
+   },
+   "estrelas": {
+    "integerValue": "4"
+   }
+  },
+  "createTime": "2025-11-01T18:49:37.670413Z",
+  "updateTime": "2026-12-24T18:50:55.549606Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/treino_sobrevivencia/UPfvwU2ukAcMV1hdufQH",
+  "fields": {
+   "fragmentos_atual": {
+    "integerValue": "32"
+   },
+   "estrelas": {
+    "integerValue": "4"
+   },
+   "preco": {
+    "integerValue": "1300"
+   },
+   "fragmentos_total": {
+    "integerValue": "200"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "elemento": {
+    "stringValue": "Água"
+   },
+   "origem": {
+    "stringValue": "treino_sobrevivencia"
+   },
+   "ninja": {
+    "stringValue": "Zabuza edo"
+   }
+  },
+  "createTime": "2025-11-01T18:49:38.155014Z",
+  "updateTime": "2026-12-24T18:50:55.617338Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/treino_sobrevivencia/UXxrpKdU18dqDkgYyQgB",
+  "fields": {
+   "preco": {
+    "integerValue": "320"
+   },
+   "origem": {
+    "stringValue": "treino_sobrevivencia"
+   },
+   "elemento": {
+    "stringValue": "Fogo"
+   },
+   "fragmentos_atual": {
+    "integerValue": "98"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "estrelas": {
+    "integerValue": "4"
+   },
+   "ninja": {
+    "stringValue": "Pain: Caminho Asura"
+   },
+   "fragmentos_total": {
+    "integerValue": "200"
+   }
+  },
+  "createTime": "2025-11-01T18:49:36.408651Z",
+  "updateTime": "2026-12-24T18:50:55.663546Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/treino_sobrevivencia/VLtvkuiwkG5ICnUfPLOK",
+  "fields": {
+   "preco": {
+    "integerValue": "1300"
+   },
+   "estrelas": {
+    "integerValue": "4"
+   },
+   "fragmentos_total": {
+    "integerValue": "200"
+   },
+   "origem": {
+    "stringValue": "treino_sobrevivencia"
+   },
+   "fragmentos_atual": {
+    "integerValue": "46"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "ninja": {
+    "stringValue": "Yagura[Jinchuuriki da Três Caudas]"
+   },
+   "elemento": {
+    "stringValue": "Água"
+   }
+  },
+  "createTime": "2025-11-01T18:38:36.851509Z",
+  "updateTime": "2026-12-24T18:50:55.722373Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/treino_sobrevivencia/YoQtD5kMDAV2wJb2udN7",
+  "fields": {
+   "fragmentos_atual": {
+    "integerValue": "7"
+   },
+   "preco": {
+    "integerValue": "1300"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "fragmentos_total": {
+    "integerValue": "100"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "elemento": {
+    "stringValue": "Terra"
+   },
+   "ninja": {
+    "stringValue": "Zetsu"
+   },
+   "origem": {
+    "stringValue": "treino_sobrevivencia"
+   }
+  },
+  "createTime": "2025-11-01T18:49:38.195562Z",
+  "updateTime": "2026-12-24T18:50:55.789187Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/treino_sobrevivencia/eqIMdmec1SWN4WnlY1hD",
+  "fields": {
+   "ninja": {
+    "stringValue": "Akatsuchi"
+   },
+   "elemento": {
+    "stringValue": "Terra"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_total": {
+    "integerValue": "200"
+   },
+   "origem": {
+    "stringValue": "treino_sobrevivencia"
+   },
+   "preco": {
+    "integerValue": "320"
+   },
+   "fragmentos_atual": {
+    "integerValue": "97"
+   },
+   "estrelas": {
+    "integerValue": "4"
+   }
+  },
+  "createTime": "2025-11-01T18:49:36.920684Z",
+  "updateTime": "2026-12-24T18:50:55.834882Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/treino_sobrevivencia/gIeA4SbMFSvRxuIT6na6",
+  "fields": {
+   "estrelas": {
+    "integerValue": "4"
+   },
+   "origem": {
+    "stringValue": "treino_sobrevivencia"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "ninja": {
+    "stringValue": "Fuu 7[Jinchuuriki da Sete Caudas]"
+   },
+   "fragmentos_total": {
+    "integerValue": "200"
+   },
+   "preco": {
+    "integerValue": "1300"
+   },
+   "fragmentos_atual": {
+    "integerValue": "98"
+   },
+   "elemento": {
+    "stringValue": "Vento"
+   }
+  },
+  "createTime": "2025-11-01T18:49:37.628398Z",
+  "updateTime": "2026-12-24T18:50:55.865302Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/treino_sobrevivencia/jrafOsIR5AsrcxW44tkB",
+  "fields": {
+   "estrelas": {
+    "integerValue": "4"
+   },
+   "preco": {
+    "integerValue": "1300"
+   },
+   "origem": {
+    "stringValue": "treino_sobrevivencia"
+   },
+   "elemento": {
+    "stringValue": "Relâmpago"
+   },
+   "fragmentos_total": {
+    "integerValue": "200"
+   },
+   "fragmentos_atual": {
+    "integerValue": "30"
+   },
+   "ninja": {
+    "stringValue": "Killer B[Samehada]"
+   },
+   "saldo": {
+    "nullValue": null
+   }
+  },
+  "createTime": "2025-11-01T18:49:37.708718Z",
+  "updateTime": "2026-12-24T18:50:55.912780Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/treino_sobrevivencia/n3jYMLUKDgWuWYd9F1b3",
+  "fields": {
+   "elemento": {
+    "stringValue": "Terra"
+   },
+   "preco": {
+    "integerValue": "1300"
+   },
+   "fragmentos_atual": {
+    "integerValue": "37"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_total": {
+    "integerValue": "100"
+   },
+   "origem": {
+    "stringValue": "treino_sobrevivencia"
+   },
+   "ninja": {
+    "stringValue": "Jinin"
+   }
+  },
+  "createTime": "2025-11-01T18:49:38.091948Z",
+  "updateTime": "2026-12-24T18:50:55.980796Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/treino_sobrevivencia/uW9hsxPQQcB0KDqTr0V5",
+  "fields": {
+   "origem": {
+    "stringValue": "treino_sobrevivencia"
+   },
+   "ninja": {
+    "stringValue": "Kiba[Grande Guerra Ninja]"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "elemento": {
+    "stringValue": "Terra"
+   },
+   "preco": {
+    "integerValue": "320"
+   },
+   "estrelas": {
+    "integerValue": "4"
+   },
+   "fragmentos_total": {
+    "integerValue": "200"
+   },
+   "fragmentos_atual": {
+    "integerValue": "133"
+   }
+  },
+  "createTime": "2025-11-01T18:49:37.173995Z",
+  "updateTime": "2026-12-22T23:10:04.508006Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/treino_sobrevivencia/xgqTmxAsUbggbRc2D9tW",
+  "fields": {
+   "elemento": {
+    "stringValue": "Vento"
+   },
+   "fragmentos_total": {
+    "integerValue": "200"
+   },
+   "preco": {
+    "integerValue": "320"
+   },
+   "fragmentos_atual": {
+    "integerValue": "94"
+   },
+   "ninja": {
+    "stringValue": "Pain: Caminho Naraka"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "origem": {
+    "stringValue": "treino_sobrevivencia"
+   },
+   "estrelas": {
+    "integerValue": "4"
+   }
+  },
+  "createTime": "2025-11-01T18:49:36.346115Z",
+  "updateTime": "2026-12-24T18:50:56.052540Z"
+ }
+]

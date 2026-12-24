@@ -1,0 +1,2382 @@
+[
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/0inR4OJQxtsEAqzolzo9",
+  "fields": {
+   "fragmentos_atual": {
+    "integerValue": "22"
+   },
+   "ninja": {
+    "stringValue": "Kakashi [Sexto Hokage]"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "elemento": {
+    "stringValue": "Relâmpago"
+   },
+   "preco": {
+    "integerValue": "0"
+   }
+  },
+  "createTime": "2026-12-24T18:32:05.672939Z",
+  "updateTime": "2026-12-24T18:50:56.142339Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/1jEs4PPLlJ3i0awSpfiU",
+  "fields": {
+   "preco": {
+    "integerValue": "0"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "fragmentos_atual": {
+    "integerValue": "28"
+   },
+   "ninja": {
+    "stringValue": "Kakashi [Kimono]"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "elemento": {
+    "stringValue": "Relâmpago"
+   }
+  },
+  "createTime": "2026-12-24T18:32:05.621383Z",
+  "updateTime": "2026-12-24T18:50:56.189577Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/2ccat3J2kCJ2tkhAvpjb",
+  "fields": {
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "ninja": {
+    "stringValue": "Sasuke [Vale do Fim]"
+   },
+   "elemento": {
+    "stringValue": "Relâmpago"
+   },
+   "fragmentos_atual": {
+    "integerValue": "0"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   }
+  },
+  "createTime": "2026-12-24T18:32:07.369442Z",
+  "updateTime": "2026-12-24T18:50:56.233868Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/2hpk5Lnu8eVyoWY3DqF6",
+  "fields": {
+   "ninja": {
+    "stringValue": "Hashirama Senju [Reanimação]"
+   },
+   "fragmentos_atual": {
+    "integerValue": "50"
+   },
+   "elemento": {
+    "stringValue": "Terra"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   }
+  },
+  "createTime": "2026-12-24T18:32:05.009816Z",
+  "updateTime": "2026-12-24T18:50:56.262693Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/3WY9mngx1ZvGUikX7u4N",
+  "fields": {
+   "elemento": {
+    "stringValue": "Fogo"
+   },
+   "fragmentos_atual": {
+    "integerValue": "0"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "ninja": {
+    "stringValue": "Itachi Uchiha [Ronin]"
+   },
+   "saldo": {
+    "nullValue": null
+   }
+  },
+  "createTime": "2026-12-24T18:32:05.452717Z",
+  "updateTime": "2026-12-24T18:50:56.295803Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/4cH5T6xvp5BD9tupAeSx",
+  "fields": {
+   "fragmentos_atual": {
+    "integerValue": "0"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "elemento": {
+    "stringValue": "Fogo"
+   },
+   "ninja": {
+    "stringValue": "Shisui Uchiha [Susano'o]"
+   },
+   "saldo": {
+    "nullValue": null
+   }
+  },
+  "createTime": "2026-12-24T18:32:07.485477Z",
+  "updateTime": "2026-12-24T18:50:56.340644Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/4rcV5rQwf3mOy4tUrtI0",
+  "fields": {
+   "saldo": {
+    "nullValue": null
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "ninja": {
+    "stringValue": "Indra Otsutsuki [Susano'o Perfeito]"
+   },
+   "fragmentos_atual": {
+    "integerValue": "0"
+   },
+   "elemento": {
+    "stringValue": "Relâmpago"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   }
+  },
+  "createTime": "2026-12-24T18:32:05.252093Z",
+  "updateTime": "2026-12-24T18:50:56.387600Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/59DnkeGDtrN7Ck2fo5Ov",
+  "fields": {
+   "fragmentos_atual": {
+    "integerValue": "1"
+   },
+   "elemento": {
+    "stringValue": "Relâmpago"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "ninja": {
+    "stringValue": "Indra Otsutsuki"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   }
+  },
+  "createTime": "2026-12-24T18:32:05.214288Z",
+  "updateTime": "2026-12-24T18:50:56.431689Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/5UCwq4FhkyIGuA0tOUoE",
+  "fields": {
+   "saldo": {
+    "nullValue": null
+   },
+   "ninja": {
+    "stringValue": "Hagoromo Otsutsuki [Jovem]"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "fragmentos_atual": {
+    "integerValue": "17"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "elemento": {
+    "stringValue": "Relâmpago"
+   }
+  },
+  "createTime": "2026-12-24T18:32:04.851655Z",
+  "updateTime": "2026-12-24T18:50:56.462291Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/5Ze8czifW2vLbWoYkP5I",
+  "fields": {
+   "elemento": {
+    "stringValue": "Água"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "ninja": {
+    "stringValue": "Kabuto [Grande Guerra Ninja]"
+   },
+   "fragmentos_atual": {
+    "integerValue": "4"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   }
+  },
+  "createTime": "2026-12-24T18:32:05.590255Z",
+  "updateTime": "2026-12-24T18:50:56.494695Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/5bC9FOnW0TJh5T09zNRP",
+  "fields": {
+   "ninja": {
+    "stringValue": "Sakura [Sasuke Shinden]"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "fragmentos_atual": {
+    "integerValue": "22"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "elemento": {
+    "stringValue": "Água"
+   }
+  },
+  "createTime": "2026-12-24T18:32:07.275016Z",
+  "updateTime": "2026-12-24T18:50:56.539115Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/5dX5ER2mYGBPlywnWhhA",
+  "fields": {
+   "saldo": {
+    "nullValue": null
+   },
+   "elemento": {
+    "stringValue": "Fogo"
+   },
+   "ninja": {
+    "stringValue": "Madara Uchiha [Lâmina da Noite Escarlate]"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "fragmentos_atual": {
+    "integerValue": "7"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   }
+  },
+  "createTime": "2026-12-24T18:32:06.318475Z",
+  "updateTime": "2026-12-24T18:50:56.584572Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/60IhXpstcT5ercHhzyWV",
+  "fields": {
+   "elemento": {
+    "stringValue": "Vento"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "ninja": {
+    "stringValue": "Minato Namikaze [Natal]"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_atual": {
+    "integerValue": "72"
+   }
+  },
+  "createTime": "2026-12-24T18:32:06.611461Z",
+  "updateTime": "2026-12-24T18:50:56.615311Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/6TVyQweiaDq44ATdiIel",
+  "fields": {
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_atual": {
+    "integerValue": "18"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "ninja": {
+    "stringValue": "Nagato [Dia de Inverno]"
+   },
+   "elemento": {
+    "stringValue": "Vento"
+   },
+   "saldo": {
+    "nullValue": null
+   }
+  },
+  "createTime": "2026-12-24T18:32:06.642118Z",
+  "updateTime": "2026-12-24T18:50:56.643856Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/6XyEfOUFNgcieAmN2pew",
+  "fields": {
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_atual": {
+    "integerValue": "0"
+   },
+   "elemento": {
+    "stringValue": "Vento"
+   },
+   "ninja": {
+    "stringValue": "Orochimaru [Grande Guerra Ninja]"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "saldo": {
+    "nullValue": null
+   }
+  },
+  "createTime": "2026-12-24T18:32:07.071294Z",
+  "updateTime": "2026-12-24T18:50:56.725861Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/6cNivBqw4IGZcQXwcKPb",
+  "fields": {
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_atual": {
+    "integerValue": "0"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "elemento": {
+    "stringValue": "Fogo"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "ninja": {
+    "stringValue": "Obito [Jinchuuriki das Dez Caudas]"
+   }
+  },
+  "createTime": "2026-12-24T18:32:06.900611Z",
+  "updateTime": "2026-12-24T18:50:56.772643Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/7T8QfWTUEL5mQmmxSDSB",
+  "fields": {
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "ninja": {
+    "stringValue": "Ichi & San [Herdeiro da Vontade do Fogo]"
+   },
+   "fragmentos_atual": {
+    "integerValue": "4"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "elemento": {
+    "stringValue": "Fogo"
+   }
+  },
+  "createTime": "2026-12-24T18:32:05.181346Z",
+  "updateTime": "2026-12-24T18:50:56.817771Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/8LGhPWTbrI0E5xv2vU9F",
+  "fields": {
+   "elemento": {
+    "stringValue": "Terra"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "fragmentos_atual": {
+    "integerValue": "0"
+   },
+   "ninja": {
+    "stringValue": "Kurotsuchi [Traje de Banho]"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "saldo": {
+    "nullValue": null
+   }
+  },
+  "createTime": "2026-12-24T18:32:06.199055Z",
+  "updateTime": "2026-12-24T18:50:56.850720Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/8U9aYWlzzJl8BV4hh92e",
+  "fields": {
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_atual": {
+    "integerValue": "13"
+   },
+   "elemento": {
+    "stringValue": "Vento"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "ninja": {
+    "stringValue": "Naruto [Ronin]"
+   }
+  },
+  "createTime": "2026-12-24T18:32:06.745036Z",
+  "updateTime": "2026-12-24T18:50:56.894926Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/8alfnLDXLo2aWrqCEKxQ",
+  "fields": {
+   "fragmentos_atual": {
+    "integerValue": "13"
+   },
+   "ninja": {
+    "stringValue": "Mecha-Naruto"
+   },
+   "elemento": {
+    "stringValue": "Vento"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "preco": {
+    "integerValue": "0"
+   }
+  },
+  "createTime": "2026-12-24T18:32:06.577335Z",
+  "updateTime": "2026-12-24T18:50:56.941848Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/8qftTT9UCpayf8Oug95M",
+  "fields": {
+   "ninja": {
+    "stringValue": "Itachi Uchiha [Oriental]"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "elemento": {
+    "stringValue": "Fogo"
+   },
+   "fragmentos_atual": {
+    "integerValue": "1"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "preco": {
+    "integerValue": "0"
+   }
+  },
+  "createTime": "2026-12-24T18:32:05.417222Z",
+  "updateTime": "2026-12-24T18:50:56.972107Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/9HsmLPa4n80w2JoAHZa3",
+  "fields": {
+   "preco": {
+    "integerValue": "0"
+   },
+   "elemento": {
+    "stringValue": "Vento"
+   },
+   "fragmentos_atual": {
+    "integerValue": "10"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "ninja": {
+    "stringValue": "Fuu [Reanimação]"
+   }
+  },
+  "createTime": "2026-12-24T18:32:04.693317Z",
+  "updateTime": "2026-12-24T18:50:57.002737Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/9eKwSIHgxQsYndHPdCzq",
+  "fields": {
+   "ninja": {
+    "stringValue": "Karin [Time Taka]"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "elemento": {
+    "stringValue": "Fogo"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_atual": {
+    "integerValue": "1"
+   }
+  },
+  "createTime": "2026-12-24T18:32:05.743642Z",
+  "updateTime": "2026-12-24T18:50:57.032826Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/B2YeP0PQYoTA92N0b60G",
+  "fields": {
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "fragmentos_atual": {
+    "integerValue": "73"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "elemento": {
+    "stringValue": "Vento"
+   },
+   "ninja": {
+    "stringValue": "Naruto [Jutsu Sexy]"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "preco": {
+    "integerValue": "0"
+   }
+  },
+  "createTime": "2026-12-24T18:32:06.776685Z",
+  "updateTime": "2026-12-24T18:50:57.064778Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/BRGs83P3p42wtvXs2kzF",
+  "fields": {
+   "fragmentos_atual": {
+    "integerValue": "35"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "elemento": {
+    "stringValue": "Água"
+   },
+   "ninja": {
+    "stringValue": "Utakata [Reanimação]"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "estrelas": {
+    "integerValue": "3"
+   }
+  },
+  "createTime": "2026-12-24T18:32:07.743313Z",
+  "updateTime": "2026-12-24T18:50:57.110958Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/BwsSwwcROmqOWaq91Pe7",
+  "fields": {
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "elemento": {
+    "stringValue": "Água"
+   },
+   "ninja": {
+    "stringValue": "Tsunade [Quinta Hokage]"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_atual": {
+    "integerValue": "1"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   }
+  },
+  "createTime": "2026-12-24T18:32:07.683526Z",
+  "updateTime": "2026-12-24T18:50:57.144175Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/D53IB8o25yvzgexuujxe",
+  "fields": {
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_atual": {
+    "integerValue": "0"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "elemento": {
+    "stringValue": "Vento"
+   },
+   "ninja": {
+    "stringValue": "Homem Mascarado Misterioso [Road to Ninja]"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   }
+  },
+  "createTime": "2026-12-24T18:32:05.137923Z",
+  "updateTime": "2026-12-24T18:50:57.174488Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/DGAbdlwOTjjrARt6d0ex",
+  "fields": {
+   "preco": {
+    "integerValue": "0"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "elemento": {
+    "stringValue": "Fogo"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "ninja": {
+    "stringValue": "Pain: Caminho Asura [Forma Asura]"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_atual": {
+    "integerValue": "7"
+   }
+  },
+  "createTime": "2026-12-24T18:32:07.164455Z",
+  "updateTime": "2026-12-24T18:50:57.219198Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/DQ3uVhrpL5J6B2YtxQya",
+  "fields": {
+   "preco": {
+    "integerValue": "0"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_atual": {
+    "integerValue": "2"
+   },
+   "ninja": {
+    "stringValue": "Itachi Uchiha [Kimono]"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "elemento": {
+    "stringValue": "Fogo"
+   }
+  },
+  "createTime": "2026-12-24T18:32:05.384581Z",
+  "updateTime": "2026-12-24T18:50:57.251438Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/FHDNvK9CRYmwdqqVLG7P",
+  "fields": {
+   "elemento": {
+    "stringValue": "Água"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_atual": {
+    "integerValue": "28"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "ninja": {
+    "stringValue": "Tobirama Senju [Segundo Hokage]"
+   }
+  },
+  "createTime": "2026-12-24T18:32:07.651528Z",
+  "updateTime": "2026-12-24T18:50:57.297030Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/G6EXYi8DvqGdnaI3B02o",
+  "fields": {
+   "fragmentos_atual": {
+    "integerValue": "24"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "elemento": {
+    "stringValue": "Fogo"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "ninja": {
+    "stringValue": "Obito Uchiha [Violência]"
+   }
+  },
+  "createTime": "2026-12-24T18:32:06.966930Z",
+  "updateTime": "2026-12-24T18:50:57.358104Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/GvkqndhVSXbjCd8RS0ZH",
+  "fields": {
+   "elemento": {
+    "stringValue": "Terra"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_atual": {
+    "integerValue": "4"
+   },
+   "ninja": {
+    "stringValue": "Kakuzu [Criação da Akatsuki]"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "estrelas": {
+    "integerValue": "3"
+   }
+  },
+  "createTime": "2026-12-24T18:32:05.703263Z",
+  "updateTime": "2026-12-24T18:50:57.403244Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/JQ4zVkMsZzYqJvr0K2Sk",
+  "fields": {
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "fragmentos_atual": {
+    "integerValue": "6"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "elemento": {
+    "stringValue": "Vento"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "ninja": {
+    "stringValue": "Kushina Uzumaki [Natal]"
+   }
+  },
+  "createTime": "2026-12-24T18:32:06.251022Z",
+  "updateTime": "2026-12-24T18:50:57.436393Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/KYZu8MovPPNesKdO2YgW",
+  "fields": {
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_atual": {
+    "integerValue": "0"
+   },
+   "ninja": {
+    "stringValue": "Utakata [Status Bijuu]"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "elemento": {
+    "stringValue": "Água"
+   }
+  },
+  "createTime": "2026-12-24T18:32:07.776280Z",
+  "updateTime": "2026-12-24T18:50:57.481329Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/KqaZpcWBX9h4GtOyG8JW",
+  "fields": {
+   "preco": {
+    "integerValue": "0"
+   },
+   "elemento": {
+    "stringValue": "Fogo"
+   },
+   "ninja": {
+    "stringValue": "Madara Uchiha [Road to Ninja]"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "fragmentos_atual": {
+    "integerValue": "0"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   }
+  },
+  "createTime": "2026-12-24T18:32:06.504348Z",
+  "updateTime": "2026-12-24T18:50:57.527524Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/LY5C5cDyL17aGtRNIcRr",
+  "fields": {
+   "elemento": {
+    "stringValue": "Fogo"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "ninja": {
+    "stringValue": "Itachi Uchiha [Reanimação]"
+   },
+   "fragmentos_atual": {
+    "integerValue": "46"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   }
+  },
+  "createTime": "2026-12-24T18:32:05.352548Z",
+  "updateTime": "2026-12-24T18:50:57.570974Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/MEk7mYg43Sv8b6mQmLjM",
+  "fields": {
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_atual": {
+    "integerValue": "5"
+   },
+   "ninja": {
+    "stringValue": "Yagura [Reanimação]"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "elemento": {
+    "stringValue": "Água"
+   }
+  },
+  "createTime": "2026-12-24T18:32:07.806074Z",
+  "updateTime": "2026-12-24T18:50:57.604288Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/Mg7aqMMaUjRXVbLAR2zu",
+  "fields": {
+   "ninja": {
+    "stringValue": "Madara Uchiha [Olho da Lua]"
+   },
+   "elemento": {
+    "stringValue": "Fogo"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "fragmentos_atual": {
+    "integerValue": "0"
+   }
+  },
+  "createTime": "2026-12-24T18:32:06.443402Z",
+  "updateTime": "2026-12-24T18:50:57.671931Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/NSBvuZY0eCa5cPPusfTQ",
+  "fields": {
+   "elemento": {
+    "stringValue": "Fogo"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_atual": {
+    "integerValue": "0"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "ninja": {
+    "stringValue": "Obito Uchiha [Nunoboko]"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   }
+  },
+  "createTime": "2026-12-24T18:32:07.029263Z",
+  "updateTime": "2026-12-24T18:50:57.713200Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/OzpAXLwqgQOZtJFH62jg",
+  "fields": {
+   "elemento": {
+    "stringValue": "Terra"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_atual": {
+    "integerValue": "0"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "ninja": {
+    "stringValue": "Deidara [Rito do Renascimento]"
+   }
+  },
+  "createTime": "2026-12-24T18:32:04.599177Z",
+  "updateTime": "2026-12-24T18:50:57.743294Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/P2WkFt0cMkbFYu5tsXXm",
+  "fields": {
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_atual": {
+    "integerValue": "0"
+   },
+   "ninja": {
+    "stringValue": "Naruto [Sasuke Shinden]"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "elemento": {
+    "stringValue": "Vento"
+   }
+  },
+  "createTime": "2026-12-24T18:32:06.824854Z",
+  "updateTime": "2026-12-24T18:50:57.775936Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/PSARRxZDG04w6gAITKit",
+  "fields": {
+   "estrelas": {
+    "integerValue": "2"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_atual": {
+    "integerValue": "3"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_total": {
+    "integerValue": "30"
+   },
+   "elemento": {
+    "stringValue": "Terra"
+   },
+   "ninja": {
+    "stringValue": "Kitsuchi [Grande Guerra Ninja]"
+   }
+  },
+  "createTime": "2026-12-24T18:32:05.930318Z",
+  "updateTime": "2026-12-24T18:50:57.821753Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/PvUH7zYfIXspNJaaw4d0",
+  "fields": {
+   "fragmentos_atual": {
+    "integerValue": "0"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "elemento": {
+    "stringValue": "Fogo"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "ninja": {
+    "stringValue": "Madara Uchiha [Vale do Fim]"
+   },
+   "saldo": {
+    "nullValue": null
+   }
+  },
+  "createTime": "2026-12-24T18:32:06.412245Z",
+  "updateTime": "2026-12-24T18:50:57.852618Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/PxMFelTi6FCCFH0TDMYF",
+  "fields": {
+   "elemento": {
+    "stringValue": "Fogo"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "ninja": {
+    "stringValue": "Han [Reanimação]"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_atual": {
+    "integerValue": "10"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   }
+  },
+  "createTime": "2026-12-24T18:32:04.946775Z",
+  "updateTime": "2026-12-24T18:50:57.900328Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/QqqWoKaNQ7zgGbBKyD8l",
+  "fields": {
+   "saldo": {
+    "nullValue": null
+   },
+   "ninja": {
+    "stringValue": "Tobi [Grande Guerra Ninja]"
+   },
+   "elemento": {
+    "stringValue": "Terra"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "fragmentos_atual": {
+    "integerValue": "3"
+   }
+  },
+  "createTime": "2026-12-24T18:32:07.605702Z",
+  "updateTime": "2026-12-24T18:50:57.945034Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/RbS3mDL17hXL8X1segPk",
+  "fields": {
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "ninja": {
+    "stringValue": "Obito [Grande Guerra Ninja]"
+   },
+   "fragmentos_atual": {
+    "integerValue": "18"
+   },
+   "elemento": {
+    "stringValue": "Fogo"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "preco": {
+    "integerValue": "0"
+   }
+  },
+  "createTime": "2026-12-24T18:32:06.930463Z",
+  "updateTime": "2026-12-24T18:50:57.978458Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/Rro6n9yYE0nt0Ob4MDu0",
+  "fields": {
+   "preco": {
+    "integerValue": "0"
+   },
+   "elemento": {
+    "stringValue": "Fogo"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_atual": {
+    "integerValue": "0"
+   },
+   "ninja": {
+    "stringValue": "Itachi Uchiha [Road to Ninja]"
+   }
+  },
+  "createTime": "2026-12-24T18:32:05.485321Z",
+  "updateTime": "2026-12-24T18:50:58.009732Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/TuOZbILQE6ObBdmHFCJo",
+  "fields": {
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "elemento": {
+    "stringValue": "Relâmpago"
+   },
+   "fragmentos_atual": {
+    "integerValue": "0"
+   },
+   "ninja": {
+    "stringValue": "Pain [Reunião dos Seis Caminhos]"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "estrelas": {
+    "integerValue": "3"
+   }
+  },
+  "createTime": "2026-12-24T18:32:07.198594Z",
+  "updateTime": "2026-12-24T18:50:58.039452Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/VDg2XfTsEDKv8veHBYsk",
+  "fields": {
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "fragmentos_atual": {
+    "integerValue": "34"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "elemento": {
+    "stringValue": "Vento"
+   },
+   "ninja": {
+    "stringValue": "Terceiro Kazekage [Reanimação]"
+   }
+  },
+  "createTime": "2026-12-24T18:32:07.517071Z",
+  "updateTime": "2026-12-24T18:50:58.072123Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/VYh2MFbFkGajqS5ynO2M",
+  "fields": {
+   "elemento": {
+    "stringValue": "Vento"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_atual": {
+    "integerValue": "37"
+   },
+   "ninja": {
+    "stringValue": "Orochimaru [Garoto]"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "saldo": {
+    "nullValue": null
+   }
+  },
+  "createTime": "2026-12-24T18:32:07.103048Z",
+  "updateTime": "2026-12-24T18:50:58.105787Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/Vx9OroMbzm8bf31up4rm",
+  "fields": {
+   "fragmentos_atual": {
+    "integerValue": "29"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "ninja": {
+    "stringValue": "Kurotsuchi [Rito do Renascimento]"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "elemento": {
+    "stringValue": "Terra"
+   }
+  },
+  "createTime": "2026-12-24T18:32:06.129484Z",
+  "updateTime": "2026-12-24T18:50:58.149136Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/YQEna0xHoAHKg1igQ3tm",
+  "fields": {
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_atual": {
+    "integerValue": "30"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "elemento": {
+    "stringValue": "Fogo"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "ninja": {
+    "stringValue": "Madara Uchiha [Grande Guerra Ninja]"
+   }
+  },
+  "createTime": "2026-12-24T18:32:06.284477Z",
+  "updateTime": "2026-12-24T18:50:58.182729Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/YtyllcrCo6evKbrymPrn",
+  "fields": {
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_atual": {
+    "integerValue": "10"
+   },
+   "elemento": {
+    "stringValue": "Relâmpago"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "ninja": {
+    "stringValue": "Kimimaro [Halloween]"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   }
+  },
+  "createTime": "2026-12-24T18:32:05.837632Z",
+  "updateTime": "2026-12-24T18:50:58.227793Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/ZFrmxjyYbbwL0IekxwRp",
+  "fields": {
+   "preco": {
+    "integerValue": "0"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "elemento": {
+    "stringValue": "Vento"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "ninja": {
+    "stringValue": "Orochimaru [Ano Novo]"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_atual": {
+    "integerValue": "5"
+   }
+  },
+  "createTime": "2026-12-24T18:32:07.135240Z",
+  "updateTime": "2026-12-24T18:50:58.258363Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/ZKCOgubcfG9AVngLb7Qw",
+  "fields": {
+   "preco": {
+    "integerValue": "0"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "ninja": {
+    "stringValue": "Han [Ano Novo]"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_atual": {
+    "integerValue": "5"
+   },
+   "elemento": {
+    "stringValue": "Fogo"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   }
+  },
+  "createTime": "2026-12-24T18:32:04.977751Z",
+  "updateTime": "2026-12-24T18:50:58.289137Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/bu2cPf1rUy3ViTaEOba3",
+  "fields": {
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "elemento": {
+    "stringValue": "Relâmpago"
+   },
+   "fragmentos_atual": {
+    "integerValue": "0"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "ninja": {
+    "stringValue": "Sasuke [Sasuke Shinden]"
+   },
+   "saldo": {
+    "nullValue": null
+   }
+  },
+  "createTime": "2026-12-24T18:32:07.337647Z",
+  "updateTime": "2026-12-24T18:50:58.319466Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/cELnlt6jv1v0FiDjrU2Z",
+  "fields": {
+   "fragmentos_atual": {
+    "integerValue": "0"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "elemento": {
+    "stringValue": "Vento"
+   },
+   "ninja": {
+    "stringValue": "Ashura Otsutsuki [Modo Conexão Nove Caudas]"
+   },
+   "saldo": {
+    "nullValue": null
+   }
+  },
+  "createTime": "2026-12-24T18:32:04.443131Z",
+  "updateTime": "2026-12-24T18:50:58.366515Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/d4PHuvBafD7nnc6Ryd4e",
+  "fields": {
+   "preco": {
+    "integerValue": "0"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "ninja": {
+    "stringValue": "Ay [Quarto Raikage]"
+   },
+   "elemento": {
+    "stringValue": "Relâmpago"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_atual": {
+    "integerValue": "10"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   }
+  },
+  "createTime": "2026-12-24T18:32:04.510956Z",
+  "updateTime": "2026-12-24T18:50:58.411246Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/dLAgPWlQv4QelwzbfXJh",
+  "fields": {
+   "fragmentos_atual": {
+    "integerValue": "4"
+   },
+   "ninja": {
+    "stringValue": "Zabuza [Ronin]"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "elemento": {
+    "stringValue": "Água"
+   },
+   "preco": {
+    "integerValue": "0"
+   }
+  },
+  "createTime": "2026-12-24T18:32:07.837548Z",
+  "updateTime": "2026-12-24T18:50:58.443224Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/dvodWr29lfKu9ffxWkGu",
+  "fields": {
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "elemento": {
+    "stringValue": "Terra"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_atual": {
+    "integerValue": "0"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "ninja": {
+    "stringValue": "Hashirama Senju [Vale do Fim]"
+   },
+   "saldo": {
+    "nullValue": null
+   }
+  },
+  "createTime": "2026-12-24T18:32:05.054502Z",
+  "updateTime": "2026-12-24T18:50:58.511626Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/e06odHTbMg5YYahSoQzf",
+  "fields": {
+   "ninja": {
+    "stringValue": "Obito Uchiha [Conexão da Dez Caudas]"
+   },
+   "elemento": {
+    "stringValue": "Fogo"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_atual": {
+    "integerValue": "39"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   }
+  },
+  "createTime": "2026-12-24T18:32:06.998124Z",
+  "updateTime": "2026-12-24T18:50:58.553581Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/e7n7KjPWXOduaya8VBzS",
+  "fields": {
+   "ninja": {
+    "stringValue": "Kotohime [Âmbar]"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "fragmentos_atual": {
+    "integerValue": "4"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "elemento": {
+    "stringValue": "Fogo"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   }
+  },
+  "createTime": "2026-12-24T18:32:05.960567Z",
+  "updateTime": "2026-12-24T18:50:58.597054Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/eVxMjuGZsFVlH6xZzQXd",
+  "fields": {
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_atual": {
+    "integerValue": "46"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "ninja": {
+    "stringValue": "Sasuke [Ronin]"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "elemento": {
+    "stringValue": "Relâmpago"
+   }
+  },
+  "createTime": "2026-12-24T18:32:07.305344Z",
+  "updateTime": "2026-12-24T18:50:58.630107Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/eaQreAmr4DIJM0glaXJw",
+  "fields": {
+   "estrelas": {
+    "integerValue": "2"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "elemento": {
+    "stringValue": "Água"
+   },
+   "fragmentos_atual": {
+    "integerValue": "0"
+   },
+   "fragmentos_total": {
+    "integerValue": "30"
+   },
+   "ninja": {
+    "stringValue": "Guren"
+   },
+   "saldo": {
+    "nullValue": null
+   }
+  },
+  "createTime": "2026-12-24T18:32:04.727459Z",
+  "updateTime": "2026-12-24T18:50:58.675431Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/fGlqikQzPuxxum94VHPY",
+  "fields": {
+   "ninja": {
+    "stringValue": "Sai [Meio Outono]"
+   },
+   "elemento": {
+    "stringValue": "Água"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_atual": {
+    "integerValue": "77"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   }
+  },
+  "createTime": "2026-12-24T18:32:07.228472Z",
+  "updateTime": "2026-12-24T18:50:58.720217Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/iwyzwzMlrqOHzdMyr3UW",
+  "fields": {
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "ninja": {
+    "stringValue": "Shira"
+   },
+   "fragmentos_atual": {
+    "integerValue": "3"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "elemento": {
+    "stringValue": "Terra"
+   }
+  },
+  "createTime": "2026-12-24T18:32:07.450039Z",
+  "updateTime": "2026-12-24T18:50:58.750370Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/k9k31lN79F5BygFLWXXV",
+  "fields": {
+   "fragmentos_atual": {
+    "integerValue": "2"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "ninja": {
+    "stringValue": "Hiruko [Herdeiro da Vontade do Fogo]"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "elemento": {
+    "stringValue": "Relâmpago"
+   }
+  },
+  "createTime": "2026-12-24T18:32:05.105617Z",
+  "updateTime": "2026-12-24T18:50:58.781713Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/louR5BulmZyn4utrhqsw",
+  "fields": {
+   "fragmentos_atual": {
+    "integerValue": "22"
+   },
+   "elemento": {
+    "stringValue": "Relâmpago"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "ninja": {
+    "stringValue": "Kinkaku [Status Bijuu]"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   }
+  },
+  "createTime": "2026-12-24T18:32:05.899533Z",
+  "updateTime": "2026-12-24T18:50:58.812676Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/mANHxoc2JfWEfTIKOYtt",
+  "fields": {
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "ninja": {
+    "stringValue": "Zetsu Negro"
+   },
+   "fragmentos_atual": {
+    "integerValue": "0"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "elemento": {
+    "stringValue": "Terra"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   }
+  },
+  "createTime": "2026-12-24T18:32:07.867462Z",
+  "updateTime": "2026-12-24T18:50:58.844628Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/mkrM5yobVyFIWvVdhvyB",
+  "fields": {
+   "elemento": {
+    "stringValue": "Vento"
+   },
+   "fragmentos_total": {
+    "integerValue": "30"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_atual": {
+    "integerValue": "14"
+   },
+   "estrelas": {
+    "integerValue": "2"
+   },
+   "ninja": {
+    "stringValue": "Naruto [Chakra de Nove Caudas]"
+   },
+   "saldo": {
+    "nullValue": null
+   }
+  },
+  "createTime": "2026-12-24T18:32:06.676117Z",
+  "updateTime": "2026-12-24T18:50:58.890975Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/nMBVKE7BK8mVi4nsyf1q",
+  "fields": {
+   "ninja": {
+    "stringValue": "Jirobo [Reanimação]"
+   },
+   "elemento": {
+    "stringValue": "Terra"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_total": {
+    "integerValue": "30"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "estrelas": {
+    "integerValue": "2"
+   },
+   "fragmentos_atual": {
+    "integerValue": "3"
+   }
+  },
+  "createTime": "2026-12-24T18:32:05.560102Z",
+  "updateTime": "2026-12-24T18:50:58.935926Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/og1SRKhzo2bsbApLuKnc",
+  "fields": {
+   "elemento": {
+    "stringValue": "Vento"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "fragmentos_atual": {
+    "integerValue": "10"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "ninja": {
+    "stringValue": "Naruto [Kurama]"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "saldo": {
+    "nullValue": null
+   }
+  },
+  "createTime": "2026-12-24T18:32:06.714263Z",
+  "updateTime": "2026-12-24T18:50:58.967016Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/p13n1M4OQusjj6SJ4g7q",
+  "fields": {
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "ninja": {
+    "stringValue": "Chino [Sasuke Shinden]"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "elemento": {
+    "stringValue": "Água"
+   },
+   "fragmentos_atual": {
+    "integerValue": "12"
+   }
+  },
+  "createTime": "2026-12-24T18:32:04.542074Z",
+  "updateTime": "2026-12-24T18:50:59.023220Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/p1wiq3zvJR0Wa3M3QSgS",
+  "fields": {
+   "elemento": {
+    "stringValue": "Fogo"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "ninja": {
+    "stringValue": "Jiraiya [Canto do Sapo]"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "fragmentos_atual": {
+    "integerValue": "5"
+   },
+   "saldo": {
+    "nullValue": null
+   }
+  },
+  "createTime": "2026-12-24T18:32:05.527728Z",
+  "updateTime": "2026-12-24T18:50:59.058709Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/pDHhp9b9qL87hcmtx3M2",
+  "fields": {
+   "saldo": {
+    "nullValue": null
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "ninja": {
+    "stringValue": "Itachi Uchiha [Susano'o]"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "fragmentos_atual": {
+    "integerValue": "68"
+   },
+   "elemento": {
+    "stringValue": "Fogo"
+   }
+  },
+  "createTime": "2026-12-24T18:32:05.322556Z",
+  "updateTime": "2026-12-24T18:50:59.090876Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/qGP096BzhOGiBhZNzK0U",
+  "fields": {
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "elemento": {
+    "stringValue": "Vento"
+   },
+   "fragmentos_atual": {
+    "integerValue": "0"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "ninja": {
+    "stringValue": "Naruto [Vale do Fim]"
+   },
+   "saldo": {
+    "nullValue": null
+   }
+  },
+  "createTime": "2026-12-24T18:32:06.856358Z",
+  "updateTime": "2026-12-24T18:50:59.137938Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/r813OdizQcxtm8uMZHND",
+  "fields": {
+   "ninja": {
+    "stringValue": "Akatsuchi [Rito do Renascimento]"
+   },
+   "fragmentos_atual": {
+    "integerValue": "61"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "elemento": {
+    "stringValue": "Terra"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "preco": {
+    "integerValue": "0"
+   }
+  },
+  "createTime": "2026-12-24T18:32:04.244173Z",
+  "updateTime": "2026-12-24T18:50:59.169138Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/rzrjhTBGIC5bjbATlby4",
+  "fields": {
+   "preco": {
+    "integerValue": "0"
+   },
+   "estrelas": {
+    "integerValue": "2"
+   },
+   "fragmentos_total": {
+    "integerValue": "30"
+   },
+   "elemento": {
+    "stringValue": "Vento"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_atual": {
+    "integerValue": "0"
+   },
+   "ninja": {
+    "stringValue": "Kidomaru [Reanimação]"
+   }
+  },
+  "createTime": "2026-12-24T18:32:05.803257Z",
+  "updateTime": "2026-12-24T18:50:59.213542Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/t7KOcacU2zZwVOdl3HuL",
+  "fields": {
+   "elemento": {
+    "stringValue": "Vento"
+   },
+   "fragmentos_atual": {
+    "integerValue": "0"
+   },
+   "ninja": {
+    "stringValue": "Ashura Otsutsuki"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "preco": {
+    "integerValue": "0"
+   }
+  },
+  "createTime": "2026-12-24T18:32:04.382908Z",
+  "updateTime": "2026-12-24T18:50:59.243685Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/u4DjGS5ynQk8iS0Lyxj2",
+  "fields": {
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "ninja": {
+    "stringValue": "Madara Uchiha [Jinchuuriki da Dez Caudas]"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_atual": {
+    "integerValue": "0"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "elemento": {
+    "stringValue": "Fogo"
+   }
+  },
+  "createTime": "2026-12-24T18:32:06.378161Z",
+  "updateTime": "2026-12-24T18:50:59.278365Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/w9QsIhlzCdCwgmnEkADw",
+  "fields": {
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "elemento": {
+    "stringValue": "Terra"
+   },
+   "fragmentos_atual": {
+    "integerValue": "24"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "ninja": {
+    "stringValue": "Hamura Otsutsuki"
+   },
+   "saldo": {
+    "nullValue": null
+   }
+  },
+  "createTime": "2026-12-24T18:32:04.884604Z",
+  "updateTime": "2026-12-24T18:50:59.321363Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/yBg6apbZD6g67uP0KMVw",
+  "fields": {
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "ninja": {
+    "stringValue": "Tsunade [Uma Centena de Curas]"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_atual": {
+    "integerValue": "4"
+   },
+   "elemento": {
+    "stringValue": "Água"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "preco": {
+    "integerValue": "0"
+   }
+  },
+  "createTime": "2026-12-24T18:32:07.714332Z",
+  "updateTime": "2026-12-24T18:50:59.353155Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/yvKJa7t7WD5IIH1Pyfp5",
+  "fields": {
+   "preco": {
+    "integerValue": "0"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "fragmentos_atual": {
+    "integerValue": "66"
+   },
+   "elemento": {
+    "stringValue": "Terra"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "ninja": {
+    "stringValue": "Deidara [Argila Explosiva]"
+   }
+  },
+  "createTime": "2026-12-24T18:32:04.631929Z",
+  "updateTime": "2026-12-24T18:50:59.398319Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/zKghagwDeCuFiBYNYZo4",
+  "fields": {
+   "fragmentos_atual": {
+    "integerValue": "0"
+   },
+   "ninja": {
+    "stringValue": "Guy [Portão da Morte]"
+   },
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "elemento": {
+    "stringValue": "Relâmpago"
+   },
+   "preco": {
+    "integerValue": "0"
+   }
+  },
+  "createTime": "2026-12-24T18:32:04.785745Z",
+  "updateTime": "2026-12-24T18:50:59.443494Z"
+ },
+ {
+  "name": "projects/narutogerenciador/databases/(default)/documents/bloqueado/zV7QhiOnBm5pxPjut7Av",
+  "fields": {
+   "estrelas": {
+    "integerValue": "3"
+   },
+   "fragmentos_atual": {
+    "integerValue": "51"
+   },
+   "saldo": {
+    "nullValue": null
+   },
+   "ninja": {
+    "stringValue": "Sasuke Uchiha [Oriental]"
+   },
+   "fragmentos_total": {
+    "integerValue": "80"
+   },
+   "preco": {
+    "integerValue": "0"
+   },
+   "elemento": {
+    "stringValue": "Relâmpago"
+   }
+  },
+  "createTime": "2026-12-24T18:32:07.416053Z",
+  "updateTime": "2026-12-24T18:50:59.474032Z"
+ }
+]
