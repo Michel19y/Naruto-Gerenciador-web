@@ -11,6 +11,7 @@ Ferramenta web para acompanhar a coleção de ninjas de um jogo mobile baseado e
 - Ordenar por mais barato (custo total) ou mais perto de completar a coleção
 - Estado vazio e indicador de carregamento
 - Aba **Despertares** (`despertares.html`): mostra quem está mais perto do próximo despertar; só lê o `despertares.json`
+- Aba **Treino** (`treino.html`): nível de treino de cada ninja e folhas que faltam até o máximo; só lê o `treino.json`
 
 ## 🛠️ Stack
 

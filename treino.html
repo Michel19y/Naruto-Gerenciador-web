@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Treino dos ninjas</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="despertares.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-brand">
+      <i class="fa-solid fa-user-ninja header-logo"></i>
+      <h1>Gerenciador de Ninjas</h1>
+    </div>
+  </header>
+
+  <nav class="tabs" aria-label="Páginas">
+    <a href="index.html">Ninjas</a>
+    <a href="despertares.html">Despertares</a>
+    <a href="treino.html" class="active" aria-current="page">Treino</a>
+  </nav>
+
+  <main class="main">
+    <div id="resumo" class="summary"></div>
+
+    <div class="desp-filtros">
+      <input id="busca" type="search" class="input" placeholder="Buscar ninja" aria-label="Buscar ninja">
+    </div>
+
+    <p id="aviso" class="desp-aviso" role="status">Carregando treinos...</p>
+    <div id="lista"></div>
+  </main>
+
+  <script src="images.js"></script>
+  <script src="comum.js"></script>
+  <script src="treino.js"></script>
+</body>
+</html>
