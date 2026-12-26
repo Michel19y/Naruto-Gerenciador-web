@@ -31,15 +31,16 @@
       <div id="estoque" class="desp-estoque"></div>
     </section>
 
-    <h2 class="desp-titulo">Mais próximos de subir</h2>
     <div class="desp-filtros">
       <input id="busca" type="search" class="input" placeholder="Buscar ninja" aria-label="Buscar ninja">
-      <select id="nivel" class="input" aria-label="Filtrar por nível"></select>
+      <select id="ordem" class="input" aria-label="Organizar">
+        <option value="grau">Por grau</option>
+        <option value="perto">Mais perto de upar</option>
+      </select>
     </div>
 
     <p id="aviso" class="desp-aviso" role="status">Carregando despertares...</p>
-    <ol id="lista" class="desp-lista"></ol>
-    <button id="mais" class="btn btn-ghost btn-full hidden" type="button">Mostrar mais</button>
+    <div id="lista"></div>
   </main>
 
   <script src="images.js"></script>
