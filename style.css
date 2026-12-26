@@ -94,6 +94,24 @@ body {
   flex-shrink: 0;
 }
 
+/* ── TABS ── */
+.tabs {
+  display: flex;
+  gap: 20px;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.tabs a {
+  padding: 12px 0;
+  border-bottom: 2px solid transparent;
+  color: var(--text-muted);
+  font-weight: 600;
+  text-decoration: none;
+}
+.tabs a:hover { color: var(--text); }
+.tabs a.active { border-color: var(--accent); color: var(--text); }
+
 /* ── BUTTONS ── */
 .btn {
   display: inline-flex;

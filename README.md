@@ -10,6 +10,7 @@ Ferramenta web para acompanhar a coleção de ninjas de um jogo mobile baseado e
 - Filtrar por nome, estrelas, elemento ou coleção
 - Ordenar por mais barato (custo total) ou mais perto de completar a coleção
 - Estado vazio e indicador de carregamento
+- Aba **Despertares** (`despertares.html`): mostra quem está mais perto do próximo despertar; só lê o `despertares.json`
 
 ## 🛠️ Stack
 

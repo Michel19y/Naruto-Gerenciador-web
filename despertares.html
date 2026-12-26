@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Despertares mais próximos</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="despertares.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-brand">
+      <i class="fa-solid fa-user-ninja header-logo"></i>
+      <h1>Gerenciador de Ninjas</h1>
+    </div>
+  </header>
+
+  <nav class="tabs" aria-label="Páginas">
+    <a href="index.html">Ninjas</a>
+    <a href="despertares.html" class="active" aria-current="page">Despertares</a>
+  </nav>
+
+  <main class="main">
+    <div id="resumo" class="summary"></div>
+
+    <section aria-labelledby="titulo-estoque">
+      <h2 id="titulo-estoque" class="desp-titulo">Materiais que travam mais ninjas</h2>
+      <div id="estoque" class="desp-estoque"></div>
+    </section>
+
+    <h2 class="desp-titulo">Mais próximos de subir</h2>
+    <div class="desp-filtros">
+      <input id="busca" type="search" class="input" placeholder="Buscar ninja" aria-label="Buscar ninja">
+      <select id="nivel" class="input" aria-label="Filtrar por nível"></select>
+    </div>
+
+    <p id="aviso" class="desp-aviso" role="status">Carregando despertares...</p>
+    <ol id="lista" class="desp-lista"></ol>
+    <button id="mais" class="btn btn-ghost btn-full hidden" type="button">Mostrar mais</button>
+  </main>
+
+  <script src="images.js"></script>
+  <script src="despertares.js"></script>
+</body>
+</html>
