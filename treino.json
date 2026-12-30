@@ -1,27 +1,16 @@
 {
-  "atualizado_em": "2026-12-26T21:15:00-03:00",
+  "atualizado_em": "2026-12-30T13:10:00-03:00",
   "nivel_maximo": 79,
   "nivel_dos_ninjas": 106,
-  "folhas": 2905,
+  "folhas": 53814,
   "custo_do_zero": 83170,
   "resumo": {
     "total": 318,
-    "completos": 183,
-    "faltando": 135,
-    "folhas_faltando": 8695630
+    "completos": 185,
+    "faltando": 133,
+    "folhas_faltando": 8673163
   },
   "ninjas": [
-    {
-      "ninja": "Sasuke [Susano'o]",
-      "elemento": "Relâmpago",
-      "vida": 79,
-      "ataque": 77,
-      "defesa": 77,
-      "ninjutsu": 77,
-      "resistencia": 77,
-      "folhas_faltando": 4712,
-      "percentual": 94
-    },
     {
       "ninja": "Shisui Uchiha [Kimono]",
       "elemento": "Fogo",
@@ -40,8 +29,8 @@
       "ataque": 79,
       "defesa": 79,
       "ninjutsu": 79,
-      "resistencia": 67,
-      "folhas_faltando": 6353,
+      "resistencia": 68,
+      "folhas_faltando": 5894,
       "percentual": 92
     },
     {
@@ -109,17 +98,6 @@
       "resistencia": 74,
       "folhas_faltando": 13785,
       "percentual": 83
-    },
-    {
-      "ninja": "Shisui Uchiha [Oriental]",
-      "elemento": "Fogo",
-      "vida": 73,
-      "ataque": 73,
-      "defesa": 73,
-      "ninjutsu": 73,
-      "resistencia": 73,
-      "folhas_faltando": 17020,
-      "percentual": 79
     },
     {
       "ninja": "Gaara [Traje de Banho]",
@@ -991,6 +969,17 @@
       "percentual": 15
     },
     {
+      "ninja": "Kabuto [Halloween]",
+      "elemento": "Água",
+      "vida": 73,
+      "ataque": 0,
+      "defesa": 0,
+      "ninjutsu": 0,
+      "resistencia": 0,
+      "folhas_faltando": 69940,
+      "percentual": 15
+    },
+    {
       "ninja": "Kakuzu [Reanimação]",
       "elemento": "Terra",
       "vida": 0,
@@ -1266,17 +1255,6 @@
       "percentual": 15
     },
     {
-      "ninja": "Shizune [Ano novo]",
-      "elemento": "Terra",
-      "vida": 73,
-      "ataque": 0,
-      "defesa": 0,
-      "ninjutsu": 0,
-      "resistencia": 0,
-      "folhas_faltando": 69940,
-      "percentual": 15
-    },
-    {
       "ninja": "Shizune [Fada]",
       "elemento": "Terra",
       "vida": 0,
@@ -1398,30 +1376,19 @@
       "percentual": 5
     },
     {
-      "ninja": "Anko [Ano Novo]",
-      "elemento": "Fogo",
-      "vida": 0,
-      "ataque": 0,
-      "defesa": 0,
-      "ninjutsu": 0,
-      "resistencia": 0,
-      "folhas_faltando": 83170,
-      "percentual": 0
-    },
-    {
       "ninja": "Ino [Roupa de Verão]",
       "elemento": "Terra",
       "vida": 0,
       "ataque": 0,
       "defesa": 0,
-      "ninjutsu": 0,
+      "ninjutsu": 12,
       "resistencia": 0,
-      "folhas_faltando": 83170,
+      "folhas_faltando": 82894,
       "percentual": 0
     },
     {
-      "ninja": "Kabuto [Halloween]",
-      "elemento": "Água",
+      "ninja": "Anko [Ano Novo]",
+      "elemento": "Fogo",
       "vida": 0,
       "ataque": 0,
       "defesa": 0,
@@ -1488,6 +1455,17 @@
     {
       "ninja": "Sasori [Hiruko]",
       "elemento": "Fogo",
+      "vida": 0,
+      "ataque": 0,
+      "defesa": 0,
+      "ninjutsu": 0,
+      "resistencia": 0,
+      "folhas_faltando": 83170,
+      "percentual": 0
+    },
+    {
+      "ninja": "Shizune [Ano novo]",
+      "elemento": "Terra",
       "vida": 0,
       "ataque": 0,
       "defesa": 0,
@@ -2949,8 +2927,8 @@
       "percentual": 100
     },
     {
-      "ninja": "Personagem principal (Garra das Águas)",
-      "elemento": "Água",
+      "ninja": "Personagem principal (Punho de Pedra)",
+      "elemento": "Terra",
       "vida": 79,
       "ataque": 79,
       "defesa": 79,
@@ -3136,6 +3114,17 @@
       "percentual": 100
     },
     {
+      "ninja": "Sasuke [Susano'o]",
+      "elemento": "Relâmpago",
+      "vida": 79,
+      "ataque": 79,
+      "defesa": 79,
+      "ninjutsu": 79,
+      "resistencia": 79,
+      "folhas_faltando": 0,
+      "percentual": 100
+    },
+    {
       "ninja": "Shikaku Nara",
       "elemento": "Terra",
       "vida": 79,
@@ -3204,6 +3193,17 @@
     {
       "ninja": "Shino [Grande Guerra Ninja]",
       "elemento": "Terra",
+      "vida": 79,
+      "ataque": 79,
+      "defesa": 79,
+      "ninjutsu": 79,
+      "resistencia": 79,
+      "folhas_faltando": 0,
+      "percentual": 100
+    },
+    {
+      "ninja": "Shisui Uchiha [Oriental]",
+      "elemento": "Fogo",
       "vida": 79,
       "ataque": 79,
       "defesa": 79,
